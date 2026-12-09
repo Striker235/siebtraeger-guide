@@ -1,5 +1,5 @@
 {
- "geprueft": "2026-12-02T13:22:23+01:00",
+ "geprueft": "2026-12-09T01:37:57+01:00",
  "hinweis": "Stand der letzten Prüfung. Preise aus den JSON-LD-Angeboten der Shopseiten oder aus einem Produktfeed. tief_30: niedrigster Tagespreis der 30 Tage vor dem Prüftag. Amazon und OTTO nur als Link.",
  "produkte": {
   "einsteiger-bambino-plus": {
@@ -29,7 +29,7 @@
    "angebote": [
     {
      "status": "ok",
-     "preis": 232.99,
+     "preis": 217.99,
      "shop": "roastmarket"
     },
     {
@@ -41,9 +41,9 @@
      "shop": "OTTO"
     }
    ],
-   "bester_preis": 232.99,
+   "bester_preis": 217.99,
    "bester_shop": "roastmarket",
-   "tage_mit_daten": 15,
+   "tage_mit_daten": 22,
    "daten_seit": "2026-11-17",
    "tief_30": 205.99,
    "tief_30_datum": "2026-11-30",
@@ -73,10 +73,10 @@
    ],
    "bester_preis": 149.99,
    "bester_shop": "De’Longhi",
-   "tage_mit_daten": 15,
+   "tage_mit_daten": 22,
    "daten_seit": "2026-11-17",
    "tief_30": 149.99,
-   "tief_30_datum": "2026-12-01",
+   "tief_30_datum": "2026-12-08",
    "urteil": "kurz",
    "referenz": {
     "datum": "2026-10-12",
@@ -89,7 +89,7 @@
    "angebote": [
     {
      "status": "ok",
-     "preis": 220.99,
+     "preis": 174.99,
      "ab": true,
      "shop": "roastmarket"
     },
@@ -102,10 +102,10 @@
      "shop": "OTTO"
     }
    ],
-   "bester_preis": 220.99,
+   "bester_preis": 174.99,
    "bester_shop": "roastmarket",
    "ab": true,
-   "tage_mit_daten": 15,
+   "tage_mit_daten": 22,
    "daten_seit": "2026-11-17",
    "tief_30": 168.99,
    "tief_30_datum": "2026-11-29",
@@ -121,7 +121,7 @@
    "angebote": [
     {
      "status": "ok",
-     "preis": 369.99,
+     "preis": 325.99,
      "shop": "roastmarket"
     },
     {
@@ -133,9 +133,9 @@
      "shop": "OTTO"
     }
    ],
-   "bester_preis": 369.99,
+   "bester_preis": 325.99,
    "bester_shop": "roastmarket",
-   "tage_mit_daten": 15,
+   "tage_mit_daten": 22,
    "daten_seit": "2026-11-17",
    "tief_30": 308.99,
    "tief_30_datum": "2026-11-30",
@@ -179,7 +179,7 @@
    ],
    "bester_preis": 689.99,
    "bester_shop": "roastmarket",
-   "tage_mit_daten": 15,
+   "tage_mit_daten": 22,
    "daten_seit": "2026-11-17",
    "tief_30": 564.99,
    "tief_30_datum": "2026-11-30",
@@ -194,8 +194,7 @@
    "name": "Lelit Anna PL41TEM",
    "angebote": [
     {
-     "status": "ok",
-     "preis": 547.99,
+     "status": "nicht lieferbar",
      "shop": "roastmarket"
     },
     {
@@ -203,18 +202,11 @@
      "shop": "Amazon"
     }
    ],
-   "bester_preis": 547.99,
-   "bester_shop": "roastmarket",
-   "tage_mit_daten": 15,
+   "tage_mit_daten": 18,
    "daten_seit": "2026-11-17",
    "tief_30": 547.99,
-   "tief_30_datum": "2026-12-01",
-   "urteil": "kurz",
-   "referenz": {
-    "datum": "2026-10-12",
-    "preis": 569.99,
-    "shop": "roastmarket"
-   }
+   "tief_30_datum": "2026-12-06",
+   "urteil": "kein-preis"
   },
   "mittelklasse-pegaso-pid": {
    "name": "Quick Mill Pegaso PID",
@@ -231,10 +223,10 @@
    ],
    "bester_preis": 1049.99,
    "bester_shop": "roastmarket",
-   "tage_mit_daten": 15,
+   "tage_mit_daten": 22,
    "daten_seit": "2026-11-17",
    "tief_30": 1049.99,
-   "tief_30_datum": "2026-12-01",
+   "tief_30_datum": "2026-12-08",
    "urteil": "kurz"
   },
   "mittelklasse-gaggia-classic": {
@@ -242,7 +234,7 @@
    "angebote": [
     {
      "status": "ok",
-     "preis": 499.99,
+     "preis": 479.99,
      "shop": "roastmarket"
     },
     {
@@ -254,9 +246,9 @@
      "shop": "OTTO"
     }
    ],
-   "bester_preis": 499.99,
+   "bester_preis": 479.99,
    "bester_shop": "roastmarket",
-   "tage_mit_daten": 14,
+   "tage_mit_daten": 21,
    "daten_seit": "2026-11-17",
    "tief_30": 426.99,
    "tief_30_datum": "2026-11-30",
@@ -286,7 +278,7 @@
    ],
    "bester_preis": 609.99,
    "bester_shop": "roastmarket",
-   "tage_mit_daten": 15,
+   "tage_mit_daten": 22,
    "daten_seit": "2026-11-17",
    "tief_30": 484.99,
    "tief_30_datum": "2026-11-30",
@@ -302,7 +294,7 @@
    "angebote": [
     {
      "status": "ok",
-     "preis": 2309.99,
+     "preis": 2167.99,
      "shop": "roastmarket"
     },
     {
@@ -314,9 +306,9 @@
      "shop": "OTTO"
     }
    ],
-   "bester_preis": 2309.99,
+   "bester_preis": 2167.99,
    "bester_shop": "roastmarket",
-   "tage_mit_daten": 15,
+   "tage_mit_daten": 22,
    "daten_seit": "2026-11-17",
    "tief_30": 1961.99,
    "tief_30_datum": "2026-11-29",
@@ -338,10 +330,10 @@
    ],
    "bester_preis": 4938.5,
    "bester_shop": "roastmarket",
-   "tage_mit_daten": 15,
+   "tage_mit_daten": 22,
    "daten_seit": "2026-11-17",
    "tief_30": 4938.5,
-   "tief_30_datum": "2026-12-01",
+   "tief_30_datum": "2026-12-08",
    "urteil": "kurz",
    "referenz": {
     "datum": "2026-10-12",
@@ -366,7 +358,7 @@
    "angebote": [
     {
      "status": "ok",
-     "preis": 1539.99,
+     "preis": 1349.99,
      "ab": true,
      "shop": "roastmarket"
     },
@@ -375,13 +367,13 @@
      "shop": "OTTO"
     }
    ],
-   "bester_preis": 1539.99,
+   "bester_preis": 1349.99,
    "bester_shop": "roastmarket",
    "ab": true,
-   "tage_mit_daten": 15,
+   "tage_mit_daten": 22,
    "daten_seit": "2026-11-17",
-   "tief_30": 1389.99,
-   "tief_30_datum": "2026-12-01",
+   "tief_30": 1349.99,
+   "tief_30_datum": "2026-12-08",
    "urteil": "kurz",
    "referenz": {
     "datum": "2026-10-12",
@@ -394,18 +386,16 @@
    "angebote": [
     {
      "status": "ok",
-     "preis": 1448.0,
-     "ab": true,
+     "preis": 1499.0,
      "shop": "roastmarket"
     }
    ],
-   "bester_preis": 1448.0,
+   "bester_preis": 1499.0,
    "bester_shop": "roastmarket",
-   "ab": true,
-   "tage_mit_daten": 15,
+   "tage_mit_daten": 22,
    "daten_seit": "2026-11-17",
    "tief_30": 1448.0,
-   "tief_30_datum": "2026-12-01",
+   "tief_30_datum": "2026-12-04",
    "urteil": "kurz",
    "referenz": {
     "datum": "2026-10-12",
@@ -418,7 +408,7 @@
    "angebote": [
     {
      "status": "ok",
-     "preis": 372.99,
+     "preis": 354.99,
      "ab": true,
      "shop": "roastmarket"
     },
@@ -431,10 +421,10 @@
      "shop": "OTTO"
     }
    ],
-   "bester_preis": 372.99,
+   "bester_preis": 354.99,
    "bester_shop": "roastmarket",
    "ab": true,
-   "tage_mit_daten": 15,
+   "tage_mit_daten": 22,
    "daten_seit": "2026-11-17",
    "tief_30": 332.99,
    "tief_30_datum": "2026-11-30",
@@ -464,7 +454,7 @@
    ],
    "bester_preis": 219.99,
    "bester_shop": "roastmarket",
-   "tage_mit_daten": 15,
+   "tage_mit_daten": 22,
    "daten_seit": "2026-11-17",
    "tief_30": 207.99,
    "tief_30_datum": "2026-11-30",
@@ -485,7 +475,7 @@
     },
     {
      "status": "ok",
-     "preis": 162.99,
+     "preis": 169.99,
      "shop": "roastmarket"
     },
     {
@@ -497,9 +487,9 @@
      "shop": "OTTO"
     }
    ],
-   "bester_preis": 162.99,
+   "bester_preis": 169.99,
    "bester_shop": "roastmarket",
-   "tage_mit_daten": 15,
+   "tage_mit_daten": 22,
    "daten_seit": "2026-11-17",
    "tief_30": 152.99,
    "tief_30_datum": "2026-11-30",
