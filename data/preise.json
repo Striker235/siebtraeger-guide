@@ -1,5 +1,5 @@
 {
- "geprueft": "2026-12-09T01:37:57+01:00",
+ "geprueft": "2026-12-16T07:58:33+01:00",
  "hinweis": "Stand der letzten Prüfung. Preise aus den JSON-LD-Angeboten der Shopseiten oder aus einem Produktfeed. tief_30: niedrigster Tagespreis der 30 Tage vor dem Prüftag. Amazon und OTTO nur als Link.",
  "produkte": {
   "einsteiger-bambino-plus": {
@@ -43,16 +43,12 @@
    ],
    "bester_preis": 217.99,
    "bester_shop": "roastmarket",
-   "tage_mit_daten": 22,
+   "tage_mit_daten": 28,
    "daten_seit": "2026-11-17",
    "tief_30": 205.99,
    "tief_30_datum": "2026-11-30",
-   "urteil": "kurz",
-   "referenz": {
-    "datum": "2026-10-12",
-    "preis": 232.99,
-    "shop": "roastmarket"
-   }
+   "urteil": "hoch",
+   "abstand": 0.0583
   },
   "einsteiger-dedica": {
    "name": "De’Longhi Dedica Style EC685.M",
@@ -73,16 +69,12 @@
    ],
    "bester_preis": 149.99,
    "bester_shop": "De’Longhi",
-   "tage_mit_daten": 22,
+   "tage_mit_daten": 28,
    "daten_seit": "2026-11-17",
    "tief_30": 149.99,
-   "tief_30_datum": "2026-12-08",
-   "urteil": "kurz",
-   "referenz": {
-    "datum": "2026-10-12",
-    "preis": 149.0,
-    "shop": "De’Longhi"
-   }
+   "tief_30_datum": "2026-12-14",
+   "urteil": "gleich",
+   "abstand": 0.0
   },
   "einsteiger-wmf-lumero": {
    "name": "WMF Lumero Espresso",
@@ -105,16 +97,12 @@
    "bester_preis": 174.99,
    "bester_shop": "roastmarket",
    "ab": true,
-   "tage_mit_daten": 22,
+   "tage_mit_daten": 28,
    "daten_seit": "2026-11-17",
    "tief_30": 168.99,
    "tief_30_datum": "2026-11-29",
-   "urteil": "kurz",
-   "referenz": {
-    "datum": "2026-10-12",
-    "preis": 220.99,
-    "shop": "roastmarket"
-   }
+   "urteil": "hoch",
+   "abstand": 0.0355
   },
   "einsteiger-solis-perfetta": {
    "name": "Solis Barista Perfetta Plus",
@@ -122,6 +110,7 @@
     {
      "status": "ok",
      "preis": 325.99,
+     "ab": true,
      "shop": "roastmarket"
     },
     {
@@ -135,16 +124,13 @@
    ],
    "bester_preis": 325.99,
    "bester_shop": "roastmarket",
-   "tage_mit_daten": 22,
+   "ab": true,
+   "tage_mit_daten": 28,
    "daten_seit": "2026-11-17",
    "tief_30": 308.99,
    "tief_30_datum": "2026-11-30",
-   "urteil": "kurz",
-   "referenz": {
-    "datum": "2026-10-12",
-    "preis": 369.99,
-    "shop": "roastmarket"
-   }
+   "urteil": "hoch",
+   "abstand": 0.055
   },
   "mittelklasse-profitec-go": {
    "name": "Profitec GO",
@@ -165,7 +151,7 @@
    "angebote": [
     {
      "status": "ok",
-     "preis": 689.99,
+     "preis": 687.99,
      "shop": "roastmarket"
     },
     {
@@ -177,24 +163,21 @@
      "shop": "OTTO"
     }
    ],
-   "bester_preis": 689.99,
+   "bester_preis": 687.99,
    "bester_shop": "roastmarket",
-   "tage_mit_daten": 22,
+   "tage_mit_daten": 28,
    "daten_seit": "2026-11-17",
    "tief_30": 564.99,
    "tief_30_datum": "2026-11-30",
-   "urteil": "kurz",
-   "referenz": {
-    "datum": "2026-10-12",
-    "preis": 689.99,
-    "shop": "roastmarket"
-   }
+   "urteil": "hoch",
+   "abstand": 0.2177
   },
   "mittelklasse-lelit-anna": {
    "name": "Lelit Anna PL41TEM",
    "angebote": [
     {
-     "status": "nicht lieferbar",
+     "status": "ok",
+     "preis": 547.99,
      "shop": "roastmarket"
     },
     {
@@ -202,11 +185,18 @@
      "shop": "Amazon"
     }
    ],
-   "tage_mit_daten": 18,
+   "bester_preis": 547.99,
+   "bester_shop": "roastmarket",
+   "tage_mit_daten": 23,
    "daten_seit": "2026-11-17",
    "tief_30": 547.99,
-   "tief_30_datum": "2026-12-06",
-   "urteil": "kein-preis"
+   "tief_30_datum": "2026-12-14",
+   "urteil": "kurz",
+   "referenz": {
+    "datum": "2026-10-12",
+    "preis": 569.99,
+    "shop": "roastmarket"
+   }
   },
   "mittelklasse-pegaso-pid": {
    "name": "Quick Mill Pegaso PID",
@@ -223,18 +213,19 @@
    ],
    "bester_preis": 1049.99,
    "bester_shop": "roastmarket",
-   "tage_mit_daten": 22,
+   "tage_mit_daten": 28,
    "daten_seit": "2026-11-17",
    "tief_30": 1049.99,
-   "tief_30_datum": "2026-12-08",
-   "urteil": "kurz"
+   "tief_30_datum": "2026-12-14",
+   "urteil": "gleich",
+   "abstand": 0.0
   },
   "mittelklasse-gaggia-classic": {
    "name": "Gaggia Classic Evo Pro",
    "angebote": [
     {
      "status": "ok",
-     "preis": 479.99,
+     "preis": 459.99,
      "shop": "roastmarket"
     },
     {
@@ -246,25 +237,22 @@
      "shop": "OTTO"
     }
    ],
-   "bester_preis": 479.99,
+   "bester_preis": 459.99,
    "bester_shop": "roastmarket",
-   "tage_mit_daten": 21,
+   "tage_mit_daten": 27,
    "daten_seit": "2026-11-17",
    "tief_30": 426.99,
    "tief_30_datum": "2026-11-30",
-   "urteil": "kurz",
-   "referenz": {
-    "datum": "2026-10-12",
-    "preis": 479.99,
-    "shop": "roastmarket"
-   }
+   "urteil": "hoch",
+   "abstand": 0.0773
   },
   "eb-barista-express": {
    "name": "Sage Barista Express",
    "angebote": [
     {
      "status": "ok",
-     "preis": 609.99,
+     "preis": 599.99,
+     "ab": true,
      "shop": "roastmarket"
     },
     {
@@ -276,18 +264,15 @@
      "shop": "OTTO"
     }
    ],
-   "bester_preis": 609.99,
+   "bester_preis": 599.99,
    "bester_shop": "roastmarket",
-   "tage_mit_daten": 22,
+   "ab": true,
+   "tage_mit_daten": 28,
    "daten_seit": "2026-11-17",
    "tief_30": 484.99,
    "tief_30_datum": "2026-11-30",
-   "urteil": "kurz",
-   "referenz": {
-    "datum": "2026-10-12",
-    "preis": 609.99,
-    "shop": "roastmarket"
-   }
+   "urteil": "hoch",
+   "abstand": 0.2371
   },
   "premium-lelit-bianca": {
    "name": "Lelit Bianca V3",
@@ -308,16 +293,12 @@
    ],
    "bester_preis": 2167.99,
    "bester_shop": "roastmarket",
-   "tage_mit_daten": 22,
+   "tage_mit_daten": 28,
    "daten_seit": "2026-11-17",
    "tief_30": 1961.99,
    "tief_30_datum": "2026-11-29",
-   "urteil": "kurz",
-   "referenz": {
-    "datum": "2026-10-12",
-    "preis": 2169.99,
-    "shop": "roastmarket"
-   }
+   "urteil": "hoch",
+   "abstand": 0.105
   },
   "premium-linea-mini-r": {
    "name": "La Marzocco Linea Mini R",
@@ -330,16 +311,12 @@
    ],
    "bester_preis": 4938.5,
    "bester_shop": "roastmarket",
-   "tage_mit_daten": 22,
+   "tage_mit_daten": 28,
    "daten_seit": "2026-11-17",
    "tief_30": 4938.5,
-   "tief_30_datum": "2026-12-08",
-   "urteil": "kurz",
-   "referenz": {
-    "datum": "2026-10-12",
-    "preis": 5176.5,
-    "shop": "roastmarket"
-   }
+   "tief_30_datum": "2026-12-14",
+   "urteil": "gleich",
+   "abstand": 0.0
   },
   "premium-technika-v": {
    "name": "ECM Technika V Profi PID",
@@ -370,38 +347,32 @@
    "bester_preis": 1349.99,
    "bester_shop": "roastmarket",
    "ab": true,
-   "tage_mit_daten": 22,
+   "tage_mit_daten": 28,
    "daten_seit": "2026-11-17",
    "tief_30": 1349.99,
-   "tief_30_datum": "2026-12-08",
-   "urteil": "kurz",
-   "referenz": {
-    "datum": "2026-10-12",
-    "preis": 1499.0,
-    "shop": "roastmarket"
-   }
+   "tief_30_datum": "2026-12-14",
+   "urteil": "gleich",
+   "abstand": 0.0
   },
   "premium-appartamento": {
    "name": "Rocket Appartamento TCA",
    "angebote": [
     {
      "status": "ok",
-     "preis": 1499.0,
+     "preis": 1429.99,
+     "ab": true,
      "shop": "roastmarket"
     }
    ],
-   "bester_preis": 1499.0,
+   "bester_preis": 1429.99,
    "bester_shop": "roastmarket",
-   "tage_mit_daten": 22,
+   "ab": true,
+   "tage_mit_daten": 28,
    "daten_seit": "2026-11-17",
-   "tief_30": 1448.0,
-   "tief_30_datum": "2026-12-04",
-   "urteil": "kurz",
-   "referenz": {
-    "datum": "2026-10-12",
-    "preis": 1448.0,
-    "shop": "roastmarket"
-   }
+   "tief_30": 1429.99,
+   "tief_30_datum": "2026-12-14",
+   "urteil": "gleich",
+   "abstand": 0.0
   },
   "muehlen-mignon-specialita": {
    "name": "Eureka Mignon Specialità",
@@ -424,23 +395,19 @@
    "bester_preis": 354.99,
    "bester_shop": "roastmarket",
    "ab": true,
-   "tage_mit_daten": 22,
+   "tage_mit_daten": 28,
    "daten_seit": "2026-11-17",
    "tief_30": 332.99,
    "tief_30_datum": "2026-11-30",
-   "urteil": "kurz",
-   "referenz": {
-    "datum": "2026-10-21",
-    "preis": 372.99,
-    "shop": "roastmarket"
-   }
+   "urteil": "hoch",
+   "abstand": 0.0661
   },
   "muehlen-smart-grinder-pro": {
    "name": "Sage Smart Grinder Pro",
    "angebote": [
     {
      "status": "ok",
-     "preis": 219.99,
+     "preis": 215.99,
      "shop": "roastmarket"
     },
     {
@@ -452,18 +419,14 @@
      "shop": "OTTO"
     }
    ],
-   "bester_preis": 219.99,
+   "bester_preis": 215.99,
    "bester_shop": "roastmarket",
-   "tage_mit_daten": 22,
+   "tage_mit_daten": 28,
    "daten_seit": "2026-11-17",
    "tief_30": 207.99,
    "tief_30_datum": "2026-11-30",
-   "urteil": "kurz",
-   "referenz": {
-    "datum": "2026-10-21",
-    "preis": 210.99,
-    "shop": "roastmarket"
-   }
+   "urteil": "hoch",
+   "abstand": 0.0385
   },
   "muehlen-graef-cm-800": {
    "name": "Graef CM 800",
@@ -474,8 +437,7 @@
      "shop": "Graef"
     },
     {
-     "status": "ok",
-     "preis": 169.99,
+     "status": "nicht lieferbar",
      "shop": "roastmarket"
     },
     {
@@ -487,13 +449,14 @@
      "shop": "OTTO"
     }
    ],
-   "bester_preis": 169.99,
-   "bester_shop": "roastmarket",
-   "tage_mit_daten": 22,
+   "bester_preis": 189.99,
+   "bester_shop": "Graef",
+   "tage_mit_daten": 28,
    "daten_seit": "2026-11-17",
    "tief_30": 152.99,
    "tief_30_datum": "2026-11-30",
-   "urteil": "kurz"
+   "urteil": "hoch",
+   "abstand": 0.2418
   }
  }
 }
