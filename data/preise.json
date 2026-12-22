@@ -1,5 +1,5 @@
 {
- "geprueft": "2026-12-16T07:58:33+01:00",
+ "geprueft": "2026-12-22T21:19:30+01:00",
  "hinweis": "Stand der letzten Prüfung. Preise aus den JSON-LD-Angeboten der Shopseiten oder aus einem Produktfeed. tief_30: niedrigster Tagespreis der 30 Tage vor dem Prüftag. Amazon und OTTO nur als Link.",
  "produkte": {
   "einsteiger-bambino-plus": {
@@ -18,8 +18,8 @@
      "shop": "OTTO"
     }
    ],
-   "tage_mit_daten": 12,
-   "daten_seit": "2026-11-17",
+   "tage_mit_daten": 7,
+   "daten_seit": "2026-11-22",
    "tief_30": 380.99,
    "tief_30_datum": "2026-11-29",
    "urteil": "kein-preis"
@@ -43,8 +43,8 @@
    ],
    "bester_preis": 217.99,
    "bester_shop": "roastmarket",
-   "tage_mit_daten": 28,
-   "daten_seit": "2026-11-17",
+   "tage_mit_daten": 29,
+   "daten_seit": "2026-11-22",
    "tief_30": 205.99,
    "tief_30_datum": "2026-11-30",
    "urteil": "hoch",
@@ -69,10 +69,10 @@
    ],
    "bester_preis": 149.99,
    "bester_shop": "De’Longhi",
-   "tage_mit_daten": 28,
-   "daten_seit": "2026-11-17",
+   "tage_mit_daten": 29,
+   "daten_seit": "2026-11-22",
    "tief_30": 149.99,
-   "tief_30_datum": "2026-12-14",
+   "tief_30_datum": "2026-12-21",
    "urteil": "gleich",
    "abstand": 0.0
   },
@@ -97,8 +97,8 @@
    "bester_preis": 174.99,
    "bester_shop": "roastmarket",
    "ab": true,
-   "tage_mit_daten": 28,
-   "daten_seit": "2026-11-17",
+   "tage_mit_daten": 29,
+   "daten_seit": "2026-11-22",
    "tief_30": 168.99,
    "tief_30_datum": "2026-11-29",
    "urteil": "hoch",
@@ -125,8 +125,8 @@
    "bester_preis": 325.99,
    "bester_shop": "roastmarket",
    "ab": true,
-   "tage_mit_daten": 28,
-   "daten_seit": "2026-11-17",
+   "tage_mit_daten": 29,
+   "daten_seit": "2026-11-22",
    "tief_30": 308.99,
    "tief_30_datum": "2026-11-30",
    "urteil": "hoch",
@@ -140,10 +140,7 @@
      "shop": "roastmarket"
     }
    ],
-   "tage_mit_daten": 1,
-   "daten_seit": "2026-11-17",
-   "tief_30": 839.99,
-   "tief_30_datum": "2026-11-17",
+   "tage_mit_daten": 0,
    "urteil": "kein-preis"
   },
   "mittelklasse-barista-pro": {
@@ -165,8 +162,8 @@
    ],
    "bester_preis": 687.99,
    "bester_shop": "roastmarket",
-   "tage_mit_daten": 28,
-   "daten_seit": "2026-11-17",
+   "tage_mit_daten": 29,
+   "daten_seit": "2026-11-22",
    "tief_30": 564.99,
    "tief_30_datum": "2026-11-30",
    "urteil": "hoch",
@@ -187,10 +184,10 @@
    ],
    "bester_preis": 547.99,
    "bester_shop": "roastmarket",
-   "tage_mit_daten": 23,
-   "daten_seit": "2026-11-17",
+   "tage_mit_daten": 24,
+   "daten_seit": "2026-11-22",
    "tief_30": 547.99,
-   "tief_30_datum": "2026-12-14",
+   "tief_30_datum": "2026-12-21",
    "urteil": "kurz",
    "referenz": {
     "datum": "2026-10-12",
@@ -213,10 +210,10 @@
    ],
    "bester_preis": 1049.99,
    "bester_shop": "roastmarket",
-   "tage_mit_daten": 28,
-   "daten_seit": "2026-11-17",
+   "tage_mit_daten": 29,
+   "daten_seit": "2026-11-22",
    "tief_30": 1049.99,
-   "tief_30_datum": "2026-12-14",
+   "tief_30_datum": "2026-12-21",
    "urteil": "gleich",
    "abstand": 0.0
   },
@@ -225,7 +222,7 @@
    "angebote": [
     {
      "status": "ok",
-     "preis": 459.99,
+     "preis": 479.99,
      "shop": "roastmarket"
     },
     {
@@ -237,14 +234,14 @@
      "shop": "OTTO"
     }
    ],
-   "bester_preis": 459.99,
+   "bester_preis": 479.99,
    "bester_shop": "roastmarket",
-   "tage_mit_daten": 27,
-   "daten_seit": "2026-11-17",
+   "tage_mit_daten": 28,
+   "daten_seit": "2026-11-22",
    "tief_30": 426.99,
    "tief_30_datum": "2026-11-30",
    "urteil": "hoch",
-   "abstand": 0.0773
+   "abstand": 0.1241
   },
   "eb-barista-express": {
    "name": "Sage Barista Express",
@@ -267,8 +264,8 @@
    "bester_preis": 599.99,
    "bester_shop": "roastmarket",
    "ab": true,
-   "tage_mit_daten": 28,
-   "daten_seit": "2026-11-17",
+   "tage_mit_daten": 29,
+   "daten_seit": "2026-11-22",
    "tief_30": 484.99,
    "tief_30_datum": "2026-11-30",
    "urteil": "hoch",
@@ -278,8 +275,7 @@
    "name": "Lelit Bianca V3",
    "angebote": [
     {
-     "status": "ok",
-     "preis": 2167.99,
+     "status": "nicht lieferbar",
      "shop": "roastmarket"
     },
     {
@@ -291,14 +287,11 @@
      "shop": "OTTO"
     }
    ],
-   "bester_preis": 2167.99,
-   "bester_shop": "roastmarket",
-   "tage_mit_daten": 28,
-   "daten_seit": "2026-11-17",
+   "tage_mit_daten": 29,
+   "daten_seit": "2026-11-22",
    "tief_30": 1961.99,
    "tief_30_datum": "2026-11-29",
-   "urteil": "hoch",
-   "abstand": 0.105
+   "urteil": "kein-preis"
   },
   "premium-linea-mini-r": {
    "name": "La Marzocco Linea Mini R",
@@ -311,10 +304,10 @@
    ],
    "bester_preis": 4938.5,
    "bester_shop": "roastmarket",
-   "tage_mit_daten": 28,
-   "daten_seit": "2026-11-17",
+   "tage_mit_daten": 29,
+   "daten_seit": "2026-11-22",
    "tief_30": 4938.5,
-   "tief_30_datum": "2026-12-14",
+   "tief_30_datum": "2026-12-21",
    "urteil": "gleich",
    "abstand": 0.0
   },
@@ -347,10 +340,10 @@
    "bester_preis": 1349.99,
    "bester_shop": "roastmarket",
    "ab": true,
-   "tage_mit_daten": 28,
-   "daten_seit": "2026-11-17",
+   "tage_mit_daten": 29,
+   "daten_seit": "2026-11-22",
    "tief_30": 1349.99,
-   "tief_30_datum": "2026-12-14",
+   "tief_30_datum": "2026-12-21",
    "urteil": "gleich",
    "abstand": 0.0
   },
@@ -367,10 +360,10 @@
    "bester_preis": 1429.99,
    "bester_shop": "roastmarket",
    "ab": true,
-   "tage_mit_daten": 28,
-   "daten_seit": "2026-11-17",
+   "tage_mit_daten": 29,
+   "daten_seit": "2026-11-22",
    "tief_30": 1429.99,
-   "tief_30_datum": "2026-12-14",
+   "tief_30_datum": "2026-12-21",
    "urteil": "gleich",
    "abstand": 0.0
   },
@@ -395,8 +388,8 @@
    "bester_preis": 354.99,
    "bester_shop": "roastmarket",
    "ab": true,
-   "tage_mit_daten": 28,
-   "daten_seit": "2026-11-17",
+   "tage_mit_daten": 29,
+   "daten_seit": "2026-11-22",
    "tief_30": 332.99,
    "tief_30_datum": "2026-11-30",
    "urteil": "hoch",
@@ -421,8 +414,8 @@
    ],
    "bester_preis": 215.99,
    "bester_shop": "roastmarket",
-   "tage_mit_daten": 28,
-   "daten_seit": "2026-11-17",
+   "tage_mit_daten": 29,
+   "daten_seit": "2026-11-22",
    "tief_30": 207.99,
    "tief_30_datum": "2026-11-30",
    "urteil": "hoch",
@@ -437,7 +430,8 @@
      "shop": "Graef"
     },
     {
-     "status": "nicht lieferbar",
+     "status": "ok",
+     "preis": 162.99,
      "shop": "roastmarket"
     },
     {
@@ -449,14 +443,14 @@
      "shop": "OTTO"
     }
    ],
-   "bester_preis": 189.99,
-   "bester_shop": "Graef",
-   "tage_mit_daten": 28,
-   "daten_seit": "2026-11-17",
+   "bester_preis": 162.99,
+   "bester_shop": "roastmarket",
+   "tage_mit_daten": 29,
+   "daten_seit": "2026-11-22",
    "tief_30": 152.99,
    "tief_30_datum": "2026-11-30",
    "urteil": "hoch",
-   "abstand": 0.2418
+   "abstand": 0.0654
   }
  }
 }
