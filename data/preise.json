@@ -1,12 +1,13 @@
 {
- "geprueft": "2026-12-22T21:19:30+01:00",
+ "geprueft": "2026-12-29T22:08:31+01:00",
  "hinweis": "Stand der letzten Prüfung. Preise aus den JSON-LD-Angeboten der Shopseiten oder aus einem Produktfeed. tief_30: niedrigster Tagespreis der 30 Tage vor dem Prüftag. Amazon und OTTO nur als Link.",
  "produkte": {
   "einsteiger-bambino-plus": {
    "name": "Sage Bambino Plus",
    "angebote": [
     {
-     "status": "nicht lieferbar",
+     "status": "ok",
+     "preis": 438.99,
      "shop": "roastmarket"
     },
     {
@@ -18,18 +19,25 @@
      "shop": "OTTO"
     }
    ],
-   "tage_mit_daten": 7,
-   "daten_seit": "2026-11-22",
+   "bester_preis": 438.99,
+   "bester_shop": "roastmarket",
+   "tage_mit_daten": 6,
+   "daten_seit": "2026-11-29",
    "tief_30": 380.99,
    "tief_30_datum": "2026-11-29",
-   "urteil": "kein-preis"
+   "urteil": "kurz",
+   "referenz": {
+    "datum": "2026-10-12",
+    "preis": 439.99,
+    "shop": "roastmarket"
+   }
   },
   "einsteiger-gastroback-piccolo-pro-m": {
    "name": "Gastroback Design Espresso Piccolo Pro M",
    "angebote": [
     {
      "status": "ok",
-     "preis": 217.99,
+     "preis": 232.99,
      "shop": "roastmarket"
     },
     {
@@ -41,14 +49,14 @@
      "shop": "OTTO"
     }
    ],
-   "bester_preis": 217.99,
+   "bester_preis": 232.99,
    "bester_shop": "roastmarket",
    "tage_mit_daten": 29,
-   "daten_seit": "2026-11-22",
+   "daten_seit": "2026-11-29",
    "tief_30": 205.99,
    "tief_30_datum": "2026-11-30",
    "urteil": "hoch",
-   "abstand": 0.0583
+   "abstand": 0.1311
   },
   "einsteiger-dedica": {
    "name": "De’Longhi Dedica Style EC685.M",
@@ -70,9 +78,9 @@
    "bester_preis": 149.99,
    "bester_shop": "De’Longhi",
    "tage_mit_daten": 29,
-   "daten_seit": "2026-11-22",
+   "daten_seit": "2026-11-29",
    "tief_30": 149.99,
-   "tief_30_datum": "2026-12-21",
+   "tief_30_datum": "2026-12-28",
    "urteil": "gleich",
    "abstand": 0.0
   },
@@ -81,7 +89,7 @@
    "angebote": [
     {
      "status": "ok",
-     "preis": 174.99,
+     "preis": 186.99,
      "ab": true,
      "shop": "roastmarket"
     },
@@ -94,23 +102,22 @@
      "shop": "OTTO"
     }
    ],
-   "bester_preis": 174.99,
+   "bester_preis": 186.99,
    "bester_shop": "roastmarket",
    "ab": true,
    "tage_mit_daten": 29,
-   "daten_seit": "2026-11-22",
+   "daten_seit": "2026-11-29",
    "tief_30": 168.99,
    "tief_30_datum": "2026-11-29",
    "urteil": "hoch",
-   "abstand": 0.0355
+   "abstand": 0.1065
   },
   "einsteiger-solis-perfetta": {
    "name": "Solis Barista Perfetta Plus",
    "angebote": [
     {
      "status": "ok",
-     "preis": 325.99,
-     "ab": true,
+     "preis": 369.99,
      "shop": "roastmarket"
     },
     {
@@ -122,15 +129,14 @@
      "shop": "OTTO"
     }
    ],
-   "bester_preis": 325.99,
+   "bester_preis": 369.99,
    "bester_shop": "roastmarket",
-   "ab": true,
    "tage_mit_daten": 29,
-   "daten_seit": "2026-11-22",
+   "daten_seit": "2026-11-29",
    "tief_30": 308.99,
    "tief_30_datum": "2026-11-30",
    "urteil": "hoch",
-   "abstand": 0.055
+   "abstand": 0.1974
   },
   "mittelklasse-profitec-go": {
    "name": "Profitec GO",
@@ -148,7 +154,7 @@
    "angebote": [
     {
      "status": "ok",
-     "preis": 687.99,
+     "preis": 679.99,
      "shop": "roastmarket"
     },
     {
@@ -160,14 +166,14 @@
      "shop": "OTTO"
     }
    ],
-   "bester_preis": 687.99,
+   "bester_preis": 679.99,
    "bester_shop": "roastmarket",
    "tage_mit_daten": 29,
-   "daten_seit": "2026-11-22",
+   "daten_seit": "2026-11-29",
    "tief_30": 564.99,
    "tief_30_datum": "2026-11-30",
    "urteil": "hoch",
-   "abstand": 0.2177
+   "abstand": 0.2035
   },
   "mittelklasse-lelit-anna": {
    "name": "Lelit Anna PL41TEM",
@@ -185,9 +191,9 @@
    "bester_preis": 547.99,
    "bester_shop": "roastmarket",
    "tage_mit_daten": 24,
-   "daten_seit": "2026-11-22",
+   "daten_seit": "2026-11-29",
    "tief_30": 547.99,
-   "tief_30_datum": "2026-12-21",
+   "tief_30_datum": "2026-12-28",
    "urteil": "kurz",
    "referenz": {
     "datum": "2026-10-12",
@@ -211,9 +217,9 @@
    "bester_preis": 1049.99,
    "bester_shop": "roastmarket",
    "tage_mit_daten": 29,
-   "daten_seit": "2026-11-22",
+   "daten_seit": "2026-11-29",
    "tief_30": 1049.99,
-   "tief_30_datum": "2026-12-21",
+   "tief_30_datum": "2026-12-28",
    "urteil": "gleich",
    "abstand": 0.0
   },
@@ -222,7 +228,7 @@
    "angebote": [
     {
      "status": "ok",
-     "preis": 479.99,
+     "preis": 459.99,
      "shop": "roastmarket"
     },
     {
@@ -234,14 +240,14 @@
      "shop": "OTTO"
     }
    ],
-   "bester_preis": 479.99,
+   "bester_preis": 459.99,
    "bester_shop": "roastmarket",
    "tage_mit_daten": 28,
-   "daten_seit": "2026-11-22",
+   "daten_seit": "2026-11-29",
    "tief_30": 426.99,
    "tief_30_datum": "2026-11-30",
    "urteil": "hoch",
-   "abstand": 0.1241
+   "abstand": 0.0773
   },
   "eb-barista-express": {
    "name": "Sage Barista Express",
@@ -249,7 +255,6 @@
     {
      "status": "ok",
      "preis": 599.99,
-     "ab": true,
      "shop": "roastmarket"
     },
     {
@@ -263,9 +268,8 @@
    ],
    "bester_preis": 599.99,
    "bester_shop": "roastmarket",
-   "ab": true,
    "tage_mit_daten": 29,
-   "daten_seit": "2026-11-22",
+   "daten_seit": "2026-11-29",
    "tief_30": 484.99,
    "tief_30_datum": "2026-11-30",
    "urteil": "hoch",
@@ -287,8 +291,8 @@
      "shop": "OTTO"
     }
    ],
-   "tage_mit_daten": 29,
-   "daten_seit": "2026-11-22",
+   "tage_mit_daten": 23,
+   "daten_seit": "2026-11-29",
    "tief_30": 1961.99,
    "tief_30_datum": "2026-11-29",
    "urteil": "kein-preis"
@@ -297,19 +301,15 @@
    "name": "La Marzocco Linea Mini R",
    "angebote": [
     {
-     "status": "ok",
-     "preis": 4938.5,
+     "status": "nicht lieferbar",
      "shop": "roastmarket"
     }
    ],
-   "bester_preis": 4938.5,
-   "bester_shop": "roastmarket",
    "tage_mit_daten": 29,
-   "daten_seit": "2026-11-22",
+   "daten_seit": "2026-11-29",
    "tief_30": 4938.5,
-   "tief_30_datum": "2026-12-21",
-   "urteil": "gleich",
-   "abstand": 0.0
+   "tief_30_datum": "2026-12-28",
+   "urteil": "kein-preis"
   },
   "premium-technika-v": {
    "name": "ECM Technika V Profi PID",
@@ -328,7 +328,7 @@
    "angebote": [
     {
      "status": "ok",
-     "preis": 1349.99,
+     "preis": 1389.99,
      "ab": true,
      "shop": "roastmarket"
     },
@@ -337,15 +337,15 @@
      "shop": "OTTO"
     }
    ],
-   "bester_preis": 1349.99,
+   "bester_preis": 1389.99,
    "bester_shop": "roastmarket",
    "ab": true,
    "tage_mit_daten": 29,
-   "daten_seit": "2026-11-22",
+   "daten_seit": "2026-11-29",
    "tief_30": 1349.99,
-   "tief_30_datum": "2026-12-21",
-   "urteil": "gleich",
-   "abstand": 0.0
+   "tief_30_datum": "2026-12-24",
+   "urteil": "hoch",
+   "abstand": 0.0296
   },
   "premium-appartamento": {
    "name": "Rocket Appartamento TCA",
@@ -361,9 +361,9 @@
    "bester_shop": "roastmarket",
    "ab": true,
    "tage_mit_daten": 29,
-   "daten_seit": "2026-11-22",
+   "daten_seit": "2026-11-29",
    "tief_30": 1429.99,
-   "tief_30_datum": "2026-12-21",
+   "tief_30_datum": "2026-12-28",
    "urteil": "gleich",
    "abstand": 0.0
   },
@@ -389,7 +389,7 @@
    "bester_shop": "roastmarket",
    "ab": true,
    "tage_mit_daten": 29,
-   "daten_seit": "2026-11-22",
+   "daten_seit": "2026-11-29",
    "tief_30": 332.99,
    "tief_30_datum": "2026-11-30",
    "urteil": "hoch",
@@ -415,7 +415,7 @@
    "bester_preis": 215.99,
    "bester_shop": "roastmarket",
    "tage_mit_daten": 29,
-   "daten_seit": "2026-11-22",
+   "daten_seit": "2026-11-29",
    "tief_30": 207.99,
    "tief_30_datum": "2026-11-30",
    "urteil": "hoch",
@@ -425,8 +425,7 @@
    "name": "Graef CM 800",
    "angebote": [
     {
-     "status": "ok",
-     "preis": 189.99,
+     "status": "nicht lieferbar",
      "shop": "Graef"
     },
     {
@@ -446,7 +445,7 @@
    "bester_preis": 162.99,
    "bester_shop": "roastmarket",
    "tage_mit_daten": 29,
-   "daten_seit": "2026-11-22",
+   "daten_seit": "2026-11-29",
    "tief_30": 152.99,
    "tief_30_datum": "2026-11-30",
    "urteil": "hoch",
